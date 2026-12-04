@@ -12,7 +12,7 @@ Whether you're a recruiter, instructor, or fellow developer, this website provid
 
 🔗 **Live Portfolio**
 
-https://rechelleborbe67.github.io/
+https://rechelleborbe67.github.io/my-portfolio/
 
 ---
 
@@ -184,7 +184,7 @@ Bicol University Polangui
 https://rechelleborbe67.github.io/
 
 💻 **GitHub:**  
-https://github.com/RechelleBorbe67
+https://rechelleborbe67.github.io/my-portfolio/
 
 ---
 
