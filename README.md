@@ -181,10 +181,10 @@ Bicol University Polangui
 📧 **Email:** chellbe2@gmail.com
 
 🌐 **Portfolio:**  
-https://rechelleborbe67.github.io/
+https://rechelleborbe67.github.io/my-portfolio/
 
 💻 **GitHub:**  
-https://rechelleborbe67.github.io/my-portfolio/
+https://github.com/RechelleBorbe67
 
 ---
 
